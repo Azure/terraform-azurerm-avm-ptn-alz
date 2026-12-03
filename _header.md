@@ -98,4 +98,4 @@ module "example" {
 We are providing _experimental_ support for OpenTofu.
 We do not test with OpenTofu in our CI/CD pipelines, so please raise any issues you find.
 
-We have included a `terraform.tofu` file to work around the versioning differences between Terraform and OpenTofu.
+OpenTofu must satisfy the version and provider constraints in `terraform.tf`.
