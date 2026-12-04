@@ -92,10 +92,3 @@ module "example" {
   }
 }
 ```
-
-## OpenTofu Support
-
-We are providing _experimental_ support for OpenTofu.
-We do not test with OpenTofu in our CI/CD pipelines, so please raise any issues you find.
-
-We have included a `terraform.tofu` file to work around the versioning differences between Terraform and OpenTofu.
