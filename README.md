@@ -95,13 +95,6 @@ module "example" {
 }
 ```
 
-## OpenTofu Support
-
-We are providing _experimental_ support for OpenTofu.
-We do not test with OpenTofu in our CI/CD pipelines, so please raise any issues you find.
-
-OpenTofu must satisfy the version and provider constraints in `terraform.tf`.
-
 <!-- markdownlint-disable MD033 -->
 ## Requirements
 
