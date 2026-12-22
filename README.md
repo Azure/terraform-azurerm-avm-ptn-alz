@@ -95,13 +95,6 @@ module "example" {
 }
 ```
 
-## OpenTofu Support
-
-We are providing _experimental_ support for OpenTofu.
-We do not test with OpenTofu in our CI/CD pipelines, so please raise any issues you find.
-
-We have included a `terraform.tofu` file to work around the versioning differences between Terraform and OpenTofu.
-
 <!-- markdownlint-disable MD033 -->
 ## Requirements
 
@@ -109,21 +102,9 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.12, < 2.0)
 
-- <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.10, < 2.0)
-
-- <a name="requirement_alz"></a> [alz](#requirement\_alz) (~> 0.21)
-
 - <a name="requirement_alz"></a> [alz](#requirement\_alz) (~> 0.21)
 
 - <a name="requirement_azapi"></a> [azapi](#requirement\_azapi) (~> 2.12)
-
-- <a name="requirement_azapi"></a> [azapi](#requirement\_azapi) (~> 2.4)
-
-- <a name="requirement_modtm"></a> [modtm](#requirement\_modtm) (~> 0.3)
-
-- <a name="requirement_random"></a> [random](#requirement\_random) (~> 3.6)
-
-- <a name="requirement_time"></a> [time](#requirement\_time) (~> 0.9)
 
 - <a name="requirement_time"></a> [time](#requirement\_time) (~> 0.9)
 
@@ -374,7 +355,7 @@ Default:
   },
   {
     "definition_name": "516187d4-ef64-4a1b-ad6b-a7348502976c",
-    "parameter_name": "privateDnsZoneId"
+    "parameter_name": "userAssignedIdentityResourceId"
   },
   {
     "definition_name": "56d0ed2b-60fc-44bf-af81-a78c851b5fe1",
